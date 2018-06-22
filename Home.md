@@ -5,6 +5,6 @@ Welcome to the VikOverflow wiki!
 * [Igényfelmérés eredmények](https://docs.google.com/document/d/1OXucUL5o0qli4he1nQWAuj7kAqBHBhYaiNjShobln8U/edit?usp=sharing)
 
 # Gyűlések
-[1. gyűlés]()
-[2. gyűlés]()
+1. [Views](https://github.com/DevTeamSCH/vikoverflow/wiki/1.-gy%C5%B1l%C3%A9s:-Views)
+2. [Mockups]()
 
