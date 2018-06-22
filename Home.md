@@ -6,5 +6,5 @@ Welcome to the VikOverflow wiki!
 
 # Gyűlések
 1. [Views](https://github.com/DevTeamSCH/vikoverflow/wiki/1.-gy%C5%B1l%C3%A9s:-Views)
-2. [Mockups]()
+2. [Mockups](https://github.com/DevTeamSCH/vikoverflow/wiki/2.-gy%C5%B1l%C3%A9s:-Mockups)
 
