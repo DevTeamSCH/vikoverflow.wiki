@@ -10,3 +10,6 @@ Welcome to the VikOverflow wiki!
 3. [Mockups 2](https://github.com/DevTeamSCH/vikoverflow/wiki/3.-gy%C5%B1l%C3%A9s:-Mockups-2)
 4. [Model](https://github.com/DevTeamSCH/vikoverflow/wiki/4.-gy%C5%B1l%C3%A9s:-Model)
 
+# Alkalmazás
+* [Modellek](modells)
+
