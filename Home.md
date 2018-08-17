@@ -12,5 +12,4 @@ Welcome to the VikOverflow wiki!
 5. [Pizza](https://github.com/DevTeamSCH/vikoverflow/wiki/5.-gy%C5%B1l%C3%A9s:-Pizza)
 
 # Alkalmazás
-* [Modellek](modells)
-
+* [Modellek](models)
