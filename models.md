@@ -1,3 +1,3 @@
 # Modellek
 
-![](images/models.svg)
+![](https://raw.githubusercontent.com/wiki/DevTeamSCH/vikoverflow/images/models.svg)
