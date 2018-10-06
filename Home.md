@@ -1,5 +1,8 @@
 Welcome to the VikOverflow wiki!
 
+# Projekt adatok
+* [Fejlesztők](https://github.com/DevTeamSCH/vikoverflow/wiki/Members)
+* [Mérföldkövek](https://github.com/DevTeamSCH/vikoverflow/wiki/Schedule)
 # Fontosabb doksik
 * [Alapötlet](https://docs.google.com/document/d/1EHEv-670JXMHIV148ndVISJ8Bx9fCSbEkghG15DKGvw/edit?usp=sharing)
 * [Igényfelmérés eredmények](https://docs.google.com/document/d/1OXucUL5o0qli4he1nQWAuj7kAqBHBhYaiNjShobln8U/edit?usp=sharing)
