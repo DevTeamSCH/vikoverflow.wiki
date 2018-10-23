@@ -16,3 +16,5 @@ Welcome to the VikOverflow wiki!
 
 # Alkalmazás
 * [Modellek](models)
+* [Endpoints](https://docs.google.com/spreadsheets/d/1_fdxvnUYs_uU7wDa9Q49FK3nZg_qP0vkVCSH9uEQo-g/edit#gid=0)
+
