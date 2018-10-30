@@ -15,3 +15,5 @@
 [Prehi](https://github.com/balazsprehoda)
 
 [Marci](https://github.com/martonorova)
+
+[Sanyi](https://github.com/szsanci)
